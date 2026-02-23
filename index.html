@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pawan Patidar | Data Analyst</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+  <div class="logo">Pawan<span>.</span></div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#">Home</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-text">
+    <h1> I AM Pawan Patidar</h1>
+    <h2>Data Analyst & Dashboard Developer</h2>
+    <p>
+      I specialize in transforming raw data into meaningful insights using 
+      <strong>Excel</strong>, <strong>Power BI</strong>, 
+      <strong>SQL</strong>, and <strong>Python</strong> —
+      enabling smarter business decisions through data-driven strategies.
+    </p>
+    <a href="#" class="btn">Download Resume</a>
+  </div>
+
+  <div class="hero-img">
+    <img src="Image.png" alt="Profile">
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills">
+  <h1>Technical Skills</h1>
+  <div class="cards">
+    <div class="card">Excel</div>
+    <div class="card">Power BI</div>
+    <div class="card">Tableau</div>
+    <div class="card">SQL</div>
+    <div class="card">Python</div>
+    <div class="card">Data Visualization</div>
+    <div class="card">Statistics</div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+  <h1>Projects</h1>
+
+  <div class="project-container">
+
+    <!-- Project 1 -->
+    <div class="project-card">
+      
+      <div class="project-image">
+        <img src="hr-dashboard.png" alt="HR Dashboard">
+      </div>
+
+      <div class="project-content">
+        <h3>HR Analytics Dashboard</h3>
+        <p>
+          Interactive dashboard analyzing employee attrition trends, 
+          workforce distribution, and performance insights using Excel.
+        </p>
+
+        <a href="https://github.com/Pawanpatidar03/HR-Analytics-Excel-Dashboard" target="_blank" class="project-btn">
+          <i class="fa-brands fa-github"></i> View on GitHub
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      
+      <div class="project-image">
+        <img src="Netflix 01.png" alt="Sales Dashboard">
+      </div>
+
+      <div class="project-content">
+        <h3>Netflix Analysis Dashboard</h3>
+        <p>
+          In this Dashboard,I analyzed Netflix's content library to Uncover Insights Using Tableau
+        </p>
+
+        <a href="https://github.com/Pawanpatidar03/Netflix-Tableau-Dashboard" target="_blank" class="project-btn">
+          <i class="fa-brands fa-github"></i> View on GitHub
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <h1>About Me</h1>
+
+  <div class="about-container">
+    
+    <div class="about-card">
+      <h3>Who I Am</h3>
+      <p>
+        I am a passionate Data Analyst focused on transforming raw data 
+        into actionable business insights. I enjoy working with data 
+        visualization tools and analytical techniques to solve real-world problems.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>Education</h3>
+      <p>
+        B.Tech in CSE Graduate<br>
+        Specialized in Data Analytics & Business Intelligence
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>Location</h3>
+      <p>
+        Maksi, Madhya Pradesh<br>
+        India
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <h1>Contact Me</h1>
+
+  <div class="contact-container">
+
+    <div class="contact-card">
+      <i class="fa-solid fa-envelope"></i>
+      <h3>Email</h3>
+      <p>yourmail@gmail.com</p>
+    </div>
+
+    <div class="contact-card">
+      <i class="fa-brands fa-linkedin"></i>
+      <h3>LinkedIn</h3>
+      <p>linkedin.com/in/yourprofile</p>
+    </div>
+
+    <div class="contact-card">
+      <i class="fa-solid fa-phone"></i>
+      <h3>Phone</h3>
+      <p>+91 8103952928</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Pawan Patidar | Data Analytics Portfolio
+</footer>
+
+<script>
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("navLinks");
+
+hamburger.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+  hamburger.classList.toggle("toggle");
+});
+</script>
+
+</body>
+</html>
